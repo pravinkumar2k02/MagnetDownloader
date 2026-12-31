@@ -1,0 +1,14 @@
+# Python environment and caches
+.venv/
+.venv_old*/
+__pycache__/
+*.pyc
+
+# build output
+build/
+dist/
+
+# local backups and the app's own data
+_backup/
+stream-cache/
+MagnetDownloader-data/
